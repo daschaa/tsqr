@@ -1,0 +1,16 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Reed-Solomon Error Correction > should match snapshot for known data 1`] = `
+Array [
+  151,
+  201,
+  154,
+  206,
+  44,
+  85,
+  134,
+  85,
+  228,
+  21,
+]
+`;
